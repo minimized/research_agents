@@ -1,0 +1,10 @@
+"""Project configuration constants."""
+
+from __future__ import annotations
+
+DEFAULT_GEMINI_MODEL = "gemini-2.0-flash"
+DEFAULT_TEMPERATURE = 0.2
+DEFAULT_MAX_WEB_RESULTS = 5
+DEFAULT_FINAL_LANGUAGE = "Danish"
+DEFAULT_LOCAL_CONTEXT_LIMIT = 12000
+DEFAULT_SEARCH_QUERY_LIMIT = 350

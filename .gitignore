@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.md.bak
+*.log
+research_output.md
+research_output_debug.md
